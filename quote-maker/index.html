@@ -245,11 +245,16 @@ $('dl').addEventListener('click', async ()=>{
     poster.style.transform = 'none';
     const canvas = await html2canvas(poster,{width:1080,height:1350,scale:1,backgroundColor:'#0a1020',useCORS:true});
     poster.style.transform = prev;
-    const a = document.createElement('a');
-    a.download = 'diploma-tutor-quote-' + Date.now() + '.png';
-    a.href = canvas.toDataURL('image/png');
-    $('result-img').src = a.href; $('result').style.display = 'block';
-    try{ a.click(); }catch(e){}
+    const filename = 'diploma-tutor-quote-' + Date.now() + '.png';
+    const url = canvas.toDataURL('image/png');
+    $('result-img').src = url; $('result').style.display = 'block';
+    const dl = window.claude && window.claude.use ? await window.claude.use('downloads') : null;
+    if(dl){
+      const blob = await new Promise(r => canvas.toBlob(r, 'image/png'));
+      try{ await dl.save({filename, data: blob}); }catch(e){ /* declined or unavailable: preview image below stays for manual save */ }
+    } else {
+      const a = document.createElement('a'); a.download = filename; a.href = url; a.click();
+    }
   } catch(err){ alert('ডাউনলোড করা যায়নি: ' + err.message); }
   btn.disabled = false; btn.textContent = '⬇ PNG ডাউনলোড (1080×1350)';
 });
