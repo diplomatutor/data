@@ -6,31 +6,31 @@
 <title>Board Challenge Poll</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Bangla&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--red:#ff3333;--red-deep:#c8141c;--ink:#14171f;--muted:#6b707a;--paper:#f7f6f3;--line:#e3dfd7;}
 *{box-sizing:border-box}
 html,body{margin:0;background:#ddd}
-.card{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:"Hind Siliguri",sans-serif}
+.card{width:1080px;height:1080px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:"Tiro Bangla",serif}
 .accent{position:absolute;left:84px;top:0;width:90px;height:10px;background:var(--red)}
-.top{position:absolute;left:84px;right:84px;top:72px;display:flex;align-items:center;justify-content:space-between}
+.top{position:absolute;left:84px;right:84px;top:58px;display:flex;align-items:center;justify-content:space-between}
 .top img{height:54px;display:block}
 .tag{font-family:"Poppins",sans-serif;font-weight:500;font-size:21px;letter-spacing:.08em;color:#8a8f99}
 
-.pill{position:absolute;left:84px;top:200px;display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;font-weight:700;font-size:30px;padding:8px 26px 6px;border-radius:10px}
+.pill{position:absolute;left:84px;top:152px;display:inline-flex;align-items:center;gap:12px;background:var(--red);color:#fff;font-weight:400;font-size:32px;padding:8px 26px 4px;border-radius:10px}
 .pill i{display:block;width:12px;height:12px;border-radius:50%;background:#fff}
-h1{position:absolute;left:84px;right:84px;top:275px;margin:0;font-weight:700;font-size:80px;line-height:1.3}
+h1{position:absolute;left:84px;right:84px;top:218px;margin:0;font-weight:400;font-size:70px;line-height:1.25}
 h1 span{color:var(--red)}
-.sub{position:absolute;left:84px;top:490px;font-size:32px;font-weight:600;color:var(--muted)}
+.sub{position:absolute;left:84px;top:400px;font-size:31px;font-weight:400;color:var(--muted)}
 
-.opts{position:absolute;left:84px;right:84px;top:570px;display:flex;flex-direction:column;gap:20px}
-.opt{display:flex;align-items:center;gap:28px;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px 30px 18px 20px;box-shadow:0 6px 18px rgba(20,23,31,.05)}
-.opt .emo{width:96px;height:96px;border-radius:50%;background:var(--paper);display:flex;align-items:center;justify-content:center;font-family:"Noto Color Emoji";font-size:58px;line-height:1;flex:none}
-.opt .txt{font-size:38px;font-weight:700;line-height:1.25}
-.opt .txt small{display:block;font-size:24px;font-weight:500;color:var(--muted);margin-top:2px}
+.opts{position:absolute;left:84px;right:84px;top:466px;display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.opt{display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:26px 26px 24px;box-shadow:0 6px 18px rgba(20,23,31,.05)}
+.opt .emo{width:76px;height:76px;border-radius:50%;background:var(--paper);display:flex;align-items:center;justify-content:center;font-family:"Noto Color Emoji";font-size:46px;line-height:1;flex:none}
+.opt .txt{font-size:33px;font-weight:400;line-height:1.25}
+.opt .txt small{display:block;font-size:22px;font-weight:400;color:var(--muted);margin-top:2px}
 
-.foot{position:absolute;left:84px;right:84px;bottom:60px;padding-top:24px;border-top:1px solid #d9d5cd;display:flex;align-items:center;justify-content:space-between;font-family:"Poppins",sans-serif;font-weight:500;font-size:21px;color:var(--muted)}
-.foot .ask{font-family:"Hind Siliguri",sans-serif;font-size:26px;font-weight:600;color:var(--ink)}
+.foot{position:absolute;left:84px;right:84px;bottom:40px;padding-top:20px;border-top:1px solid #d9d5cd;display:flex;align-items:center;justify-content:space-between;font-family:"Poppins",sans-serif;font-weight:500;font-size:21px;color:var(--muted)}
+.foot .ask{font-family:"Tiro Bangla",serif;font-size:28px;font-weight:400;color:var(--ink)}
 .foot .ask b{color:var(--red)}
 .foot .web{color:var(--ink);font-weight:600}
 </style>
@@ -45,7 +45,7 @@ h1 span{color:var(--red)}
 
   <div class="pill"><i></i>বোর্ড চ্যালেঞ্জের রেজাল্ট প্রকাশিত</div>
   <h1>তোমার রেজাল্টে কি<br><span>পরিবর্তন</span> এসেছে?</h1>
-  <div class="sub">রিঅ্যাক্ট দিয়ে ভোট দাও 👇</div>
+  <div class="sub">রিঅ্যাক্ট দিয়ে জানাও 👇</div>
 
   <div class="opts">
     <div class="opt"><div class="emo">❤️</div><div class="txt">রেফার্ড থেকে পাস করেছি<small>বোর্ড চ্যালেঞ্জে রেফার্ড উঠে গেছে</small></div></div>
